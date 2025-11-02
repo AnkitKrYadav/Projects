@@ -118,7 +118,7 @@ setInterval(() => {
 }, 70);
 
 //Functions
-function Start() {
+  function Start() {
   gameover.style.visibility = 'hidden';
   obs.classList.add("obsani");
   obs.style.animationDuration = 3.5 + ('s');
